@@ -43,3 +43,8 @@ Personal and competition projects. I don't list any professional employment.
 ## Education
 
 Diploma in Cybersecurity Techniques, Kut Technical Institute, Middle Technical University (MTU), Iraq. Grade: Very Good.
+
+
+## Certifications
+
+CORE, CAPT
