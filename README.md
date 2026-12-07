@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="cyb3rfix: Web Security, Penetration Testing, Software Development" src="assets/banner-light.svg" width="100%">
-</picture>
-
 # Ali Nael Aboud (cyb3rfix)
 
 **Cybersecurity Graduate · Aspiring Web Penetration Tester · Application Security Enthusiast**
